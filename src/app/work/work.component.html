@@ -1,0 +1,23 @@
+<p>work works!</p>
+
+<form [formGroup]="workForm" (ngSubmit)="submitWork()">
+    <div>
+        <label for="projektname" class="form-label">Projekt Neve</label>
+        <input type="text"  id="projektname" class="form-control" formControlName="projectName">
+    </div>
+    <div>
+        <label for="date" class="form-label">Dátum</label>
+        <input type="date"  id="date" class="form-control" formControlName="date">
+    </div>
+    <div>
+        <label for="workingHours" class="form-label">Ledolgozott órák</label>
+        <input type="number" step="0.5" id="workingHours" class="form-control" formControlName="workedHours" >
+    </div>
+    <div>
+        <label for="desc" class="form-label">Leírás</label>
+        <input type="text"  id="desc" class="form-control" formControlName="description">
+    </div>
+    <div>
+        <button class="btn btn-primary" [disabled]="workForm.invalid">Leadás</button>
+    </div>
+</form>
